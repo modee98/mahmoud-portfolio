@@ -14,6 +14,7 @@ if (isSecretAdminPage) {
 }
 
 function switchPage(pageId) {
+  document.querySelectorAll(".page.active video").forEach((video) => video.pause());
   if (!window.location.search.includes("show_me_the_magic=true")) {
   document.documentElement.classList.remove("admin-mode");
   document.body.classList.remove("admin-mode");

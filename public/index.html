@@ -17,26 +17,32 @@
   <header class="navbar">
     <a href="#home" class="nav-logo" data-page="home">MAHMOUD</a>
     <nav class="nav-links" aria-label="روابط الموقع الرئيسية">
-      <a href="#home" id="link-home" class="active" data-page="home"><span class="nav-icon">🏠</span>الرئيسية</a>
-      <a href="#about" id="link-about" data-page="about"><span class="nav-icon">👤</span>من أنا</a>
-      <a href="#services" id="link-services" data-page="services"><span class="nav-icon">💼</span>خدماتي</a>
+      <a href="#home" id="link-home" class="active" data-page="home">الرئيسية</a>
+      <a href="#about" id="link-about" data-page="about">من أنا</a>
+      <a href="#services" id="link-services" data-page="services">خدماتي</a>
     </nav>
   </header>
 
   <main id="mainContent">
     <section id="page-home" class="page active" data-page-name="home">
       <section class="hero">
-        <p class="eyebrow">Motion Graphics & 3D Visual Art</p>
-        <h1>فن الحركة<span class="emoji-fix">🎬</span><br>وعمق التفاصيل البصرية</h1>
-        <p>أهلاً بك في مساحتي الإبداعية الرقمية، حيث ندمج شغف الفن بأساليب الحركة لنصنع محتوى مرئياً يخطف الأنظار ويترك بصمة لا تُنسى.</p>
-        <a href="#services" class="cta-btn" data-page="services">اكتشف خدماتي <span class="emoji-fix">🚀</span></a>
+        <div class="hero-copy">
+          <p class="eyebrow" dir="ltr">MOTION DESIGN  /  3D ART</p>
+          <h1>أنا محمود<br><span>أحرّك الأفكار</span></h1>
+          <p>أصمّم مشاهد ثلاثية الأبعاد وأفلام موشن جرافيك، من أول رسمة حتى آخر لقطة.</p>
+          <a href="#services" class="cta-btn" data-page="services">استكشف خدماتي　←</a>
+        </div>
+        <figure class="intro">
+          <video controls playsinline preload="none" poster="intro.jpg" aria-label="مقدمة محمود في عشر ثوانٍ، موشن جرافيك وتصميم ثلاثي الأبعاد ومونتاج ومؤثرات" src="intro.mp4"></video>
+          <figcaption>فيديو تعريفي <span dir="ltr">00:10</span></figcaption>
+        </figure>
       </section>
 
-      <section class="stats-section" aria-label="إحصائيات مختصرة">
+      <section class="stats-section" aria-label="نبذة عن أعمالي">
         <div class="stats-grid">
-          <div class="stat-item"><h2>+45K</h2><p>جمهور ومتابعي منصات التفاعل الاجتماعي <span class="emoji-fix">📈</span></p></div>
-          <div class="stat-item"><h2>100%</h2><p>اهتمام بدقة التفاصيل وإخراج الحركة السينمائية <span class="emoji-fix">✨</span></p></div>
-          <div class="stat-item"><h2>2D/3D</h2><p>دمج سلس بين الكتل المسطحة والبيئات المجسمة <span class="emoji-fix">🧊</span></p></div>
+          <div class="stat-item"><h2 dir="ltr">45K+</h2><p>متابع على منصات التواصل</p></div>
+          <div class="stat-item"><h2>2D</h2><p>رسوم متحركة</p></div>
+          <div class="stat-item"><h2>3D</h2><p>تصميم ومشاهد مجسّمة</p></div>
         </div>
       </section>
 
@@ -55,7 +61,7 @@
         <p class="section-intro-text">فيديو استعراضي يوضح تناسق الحركة وتوزيع الإضاءة السينمائية.</p>
         <div class="video-showcase-container">
           <div class="video-wrapper">
-            <video controls muted loop playsinline preload="metadata" poster="poster.jpg">
+            <video controls muted loop playsinline preload="none" poster="poster.jpg">
               <source src="smart-cities.mp4" type="video/mp4">
               متصفحك لا يدعم تشغيل الفيديو حالياً.
             </video>

@@ -4,7 +4,7 @@
   --secondary: #00e5ff;
   --accent: #ffbd00;
   --text-color: #ffffff;
-  --text-muted: #a0a0a5;
+  --text-muted: #b9b9c9;
   --card-bg: rgba(22, 22, 27, 0.72);
   --nav-bg: rgba(6, 6, 8, 0.88);
   --border: rgba(255, 255, 255, 0.08);
@@ -137,30 +137,52 @@ body {
 }
 
 .hero {
-  min-height: 78vh;
+  width: min(92%, 1200px);
+  margin: auto;
+  padding-block: clamp(42px, 7vw, 108px);
   display: grid;
-  place-items: center;
-  align-content: center;
-  text-align: center;
-  padding: 0 20px;
+  grid-template-columns: 4fr 6fr;
+  align-items: center;
+  gap: 5%;
 }
 
 .eyebrow {
   color: var(--secondary);
-  letter-spacing: 0.08em;
-  font-weight: 700;
-  margin: 0 0 10px;
+  font: bold 13px sans-serif;
+  letter-spacing: .16em;
+  text-align: right;
+  margin: 0 0 18px;
 }
 
 .hero h1 {
-  font-size: clamp(2.35rem, 8vw, 4.7rem);
+  font-size: clamp(2.7rem, 5vw, 4.6rem);
   margin: 0;
-  line-height: 1.16;
-  background: linear-gradient(90deg, var(--primary), var(--secondary));
-  -webkit-background-clip: text;
+  line-height: 1.38;
+}
+
+.hero h1 span {
+  background: linear-gradient(100deg, #ff78ac, #bba5ff, #76f4ff);
   background-clip: text;
   color: transparent;
 }
+
+.intro { margin: 0; min-width: 0; }
+.intro video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: 1px solid #444063;
+  border-radius: 20px;
+  box-shadow: 0 24px 85px #5641d12b;
+}
+.intro figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  color: #c3c1db;
+}
+.intro span { font: 15px monospace; }
 
 .emoji-fix {
   background: none !important;
@@ -174,7 +196,7 @@ body {
   color: var(--text-muted);
   max-width: 720px;
   line-height: 1.85;
-  margin: 24px auto;
+  margin: 20px auto 28px;
 }
 
 .cta-btn,
@@ -189,6 +211,7 @@ body {
 }
 
 .cta-btn {
+  display: inline-block;
   background: linear-gradient(90deg, var(--primary), #d00045);
   color: #fff;
   padding: 14px 30px;
@@ -298,7 +321,7 @@ body {
 .stat-item h2 {
   font-size: clamp(2.4rem, 7vw, 3.55rem);
   margin: 0;
-  background: linear-gradient(45deg, var(--primary), var(--accent));
+  background: linear-gradient(45deg, #f88fcc, #80edff);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -712,8 +735,20 @@ td {
   }
 
   .hero {
-    min-height: 62vh;
-    padding-top: 18px;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+    padding-block: 24px;
+  }
+
+  .eyebrow { text-align: center; }
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .stat-item h2 { font-size: 1.7rem; }
+  .stat-item p {
+    font-size: .85rem;
   }
 
   .home-section,
