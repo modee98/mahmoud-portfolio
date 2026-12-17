@@ -24,6 +24,10 @@ function switchPage(pageId) {
 
   const targetPage = document.getElementById(`page-${pageId}`);
   if (targetPage) targetPage.classList.add('active');
+  if (pageId === 'home' && !isSecretAdminPage) {
+    // Native controls remain available if the browser blocks autoplay.
+    document.querySelector('video.intro').play().catch(() => {});
+  }
 
   const targetLink = document.getElementById(`link-${pageId}`);
   if (targetLink) targetLink.classList.add('active');
@@ -162,13 +166,3 @@ if (initialHash && document.getElementById(`page-${initialHash}`)) switchPage(in
 if (new URLSearchParams(window.location.search).get('show_me_the_magic') === 'true') {
   showAdminLogin();
 }
-
-const introVideo = document.querySelector('.player video');
-const playCover = document.querySelector('.play-cover');
-introVideo.controls = false;
-playCover.hidden = false;
-playCover.addEventListener('click', () => {
-  playCover.hidden = true;
-  introVideo.controls = true;
-  introVideo.play().catch(() => introVideo.focus());
-});
