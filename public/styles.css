@@ -167,9 +167,30 @@ body {
 }
 
 .intro { margin: 0; min-width: 0; }
-.intro a { color: inherit; text-decoration: none; display: block; }
-#intro-video { scroll-margin-top: 115px; }
-.intro img {
+.player { position: relative; scroll-margin-top: 115px; }
+.play-cover {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.play-cover::after {
+  content: "▶";
+  display: grid;
+  place-items: center;
+  margin: auto;
+  width: 58px;
+  height: 58px;
+  color: white;
+  font-size: 24px;
+  border-radius: 50%;
+  border: 1px solid #ffffff88;
+  background: #090b20cc;
+}
+.play-cover:hover::after { background: var(--primary); }
+.intro video {
   height: auto;
   display: block;
   width: 100%;

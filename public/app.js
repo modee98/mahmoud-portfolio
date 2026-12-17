@@ -162,3 +162,13 @@ if (initialHash && document.getElementById(`page-${initialHash}`)) switchPage(in
 if (new URLSearchParams(window.location.search).get('show_me_the_magic') === 'true') {
   showAdminLogin();
 }
+
+const introVideo = document.querySelector('.player video');
+const playCover = document.querySelector('.play-cover');
+introVideo.controls = false;
+playCover.hidden = false;
+playCover.addEventListener('click', () => {
+  playCover.hidden = true;
+  introVideo.controls = true;
+  introVideo.play().catch(() => introVideo.focus());
+});
